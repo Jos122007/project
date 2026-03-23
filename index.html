@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple ERP System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>ERP Details Management</h1>
+
+        <!-- Input Form -->
+        <form id="erp-form">
+            <input type="text" id="Name" placeholder=" Name" required>
+            <input type="text" id="course" placeholder="course" required>
+            <input type="text" id="grade" placeholder="grade" required>
+            <input type="number" id="age" placeholder="age" required>
+            <button type="submit">Add Record</button>
+        </form>
+
+        <!-- Data Table -->
+        <table id="erp-table">
+            <thead>
+                <tr>
+                    <th> Name</th>
+                    <th>grade</th>
+                    <th>course</th>
+                    <th>age</th>
+                     
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="table-body">
+                <!-- Data rows will be inserted here by JavaScript -->
+            </tbody>
+        </table>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
